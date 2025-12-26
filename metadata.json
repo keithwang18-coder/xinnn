@@ -1,0 +1,7 @@
+{
+  "name": "Christmas Tree Surprise",
+  "description": "An interactive 3D Christmas card featuring an exploding and assembling particle tree, warm lighting, and a personalized greeting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
